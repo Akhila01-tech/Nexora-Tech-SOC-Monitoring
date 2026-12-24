@@ -1,0 +1,657 @@
+
+/* =====================================
+   NEXORA TECH - GLOBAL STYLES
+===================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #080f1c;
+    color: #e5edf5;
+    font-family: Arial, sans-serif;
+    min-height: 100vh;
+}
+
+a {
+    text-decoration: none;
+}
+
+button {
+    cursor: pointer;
+    font-family: inherit;
+}
+
+input,
+textarea,
+select {
+    font-family: inherit;
+}
+
+/* =====================================
+   NAVIGATION
+===================================== */
+
+nav {
+    background: #101a26;
+    padding: 20px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    border-bottom: 1px solid #1e3440;
+}
+
+nav h2 {
+    color: #19d69b;
+}
+
+nav a {
+    color: #cbd5e1;
+    text-decoration: none;
+    margin-left: 25px;
+}
+
+nav a:hover {
+    color: #19d69b;
+}
+
+/* NEXORA TECH BRAND NAVIGATION */
+
+.main-nav {
+    background: #080f1c;
+    padding: 20px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #1b293a;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: #ffffff;
+    font-size: 21px;
+    font-weight: 800;
+    text-decoration: none;
+    letter-spacing: 1px;
+}
+
+.brand > span:last-child {
+    color: #19d69b;
+    margin-left: -7px;
+}
+
+.brand-icon {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    width: 34px;
+    height: 34px;
+    background: #19d69b;
+    color: #07131c;
+    border-radius: 9px;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.nav-links a {
+    color: #d2dce8;
+    text-decoration: none;
+    font-size: 14px;
+    margin-left: 0;
+}
+
+.nav-links a:hover {
+    color: #19d69b;
+}
+
+.nav-links .nav-register {
+    background: #19d69b;
+    color: #06141a;
+    padding: 11px 17px;
+    border-radius: 7px;
+    font-weight: bold;
+}
+
+/* =====================================
+   GENERAL CONTAINER
+===================================== */
+
+.container {
+    width: 85%;
+    max-width: 1100px;
+    margin: 65px auto;
+}
+
+/* =====================================
+   OLD HERO / GENERAL CARD
+===================================== */
+
+.hero {
+    background: linear-gradient(135deg, #102b32, #101827);
+    padding: 55px;
+    border: 1px solid #00a878;
+    border-radius: 15px;
+}
+
+.hero h1 {
+    font-size: 38px;
+    color: #19d69b;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    color: #aab8c8;
+    line-height: 1.8;
+}
+
+.card {
+    background: #111c29;
+    padding: 25px;
+    border: 1px solid #263747;
+    border-radius: 12px;
+    margin-top: 25px;
+}
+
+/* =====================================
+   BUTTONS AND INPUTS
+===================================== */
+
+input {
+    padding: 13px;
+    background: #080d14;
+    color: white;
+    border: 1px solid #385263;
+    border-radius: 6px;
+}
+
+textarea,
+select {
+    padding: 13px;
+    background: #080d14;
+    color: white;
+    border: 1px solid #385263;
+    border-radius: 6px;
+}
+
+button {
+    padding: 13px 22px;
+    background: #19d69b;
+    color: #06130e;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+button:hover {
+    background: #00ff9c;
+}
+
+.primary-btn {
+    display: inline-block;
+    padding: 13px 21px;
+    border-radius: 7px;
+    background: #19d69b;
+    color: #06141a;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.secondary-btn {
+    display: inline-block;
+    padding: 13px 21px;
+    border: 1px solid #526477;
+    border-radius: 7px;
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+/* =====================================
+   STORE HEADING
+===================================== */
+
+.store-heading {
+    margin-top: 45px;
+}
+
+.store-heading p {
+    color: #94a3b8;
+    margin-top: 8px;
+}
+
+/* =====================================
+   SEARCH
+===================================== */
+
+.search-box {
+    display: flex;
+    gap: 12px;
+    margin: 25px 0;
+}
+
+.search-box input {
+    flex: 1;
+}
+
+/* =====================================
+   PRODUCT GRID
+===================================== */
+
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 22px;
+    margin-top: 25px;
+}
+
+.product-card {
+    background: #111c29;
+    border: 1px solid #263747;
+    border-radius: 14px;
+    padding: 25px;
+    transition: 0.3s;
+}
+
+.product-card:hover {
+    border-color: #19d69b;
+    transform: translateY(-5px);
+}
+
+.product-icon {
+    font-size: 55px;
+    margin-bottom: 20px;
+}
+
+.product-card h3 {
+    color: #19d69b;
+    margin: 15px 0;
+}
+
+.product-card p {
+    color: #aab8c8;
+    min-height: 40px;
+}
+
+.tag {
+    color: #19d69b;
+    font-size: 11px;
+}
+
+.price {
+    font-size: 22px;
+    font-weight: bold;
+    margin-top: 20px;
+}
+
+/* =====================================
+   DASHBOARD
+===================================== */
+
+.dashboard-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+    margin-top: 30px;
+}
+
+.stat-card {
+    background: #111c29;
+    border: 1px solid #263747;
+    border-radius: 14px;
+    padding: 25px;
+}
+
+.stat-card h2 {
+    color: #19d69b;
+    font-size: 30px;
+    margin: 12px 0;
+}
+
+.stat-card p {
+    color: #aab8c8;
+}
+
+/* =====================================
+   NEXORA HOMEPAGE HERO
+===================================== */
+
+.shop-hero {
+    min-height: 480px;
+    padding: 75px 8%;
+    display: grid;
+    grid-template-columns: 1.2fr 0.8fr;
+    align-items: center;
+    gap: 35px;
+    background: linear-gradient(120deg, #081321, #102438);
+    overflow: hidden;
+}
+
+.hero-label,
+.section-label {
+    color: #19d69b;
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.hero-content h1 {
+    color: white;
+    font-size: clamp(36px, 5vw, 57px);
+    line-height: 1.15;
+    margin: 20px 0;
+}
+
+.hero-content h1 span {
+    color: #19d69b;
+}
+
+.hero-content > p {
+    color: #aab8c8;
+    line-height: 1.8;
+    max-width: 510px;
+}
+
+.hero-actions {
+    display: flex;
+    gap: 15px;
+    margin-top: 28px;
+    flex-wrap: wrap;
+}
+
+.hero-features {
+    display: flex;
+    gap: 40px;
+    margin-top: 45px;
+}
+
+.hero-features div {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.hero-features strong {
+    color: white;
+    font-size: 14px;
+}
+
+.hero-features small {
+    color: #91a2b5;
+}
+
+/* =====================================
+   HOMEPAGE LAPTOP ILLUSTRATION
+===================================== */
+
+.hero-visual {
+    min-height: 300px;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.hero-circle {
+    position: absolute;
+    width: 290px;
+    height: 290px;
+    border-radius: 50%;
+    background: radial-gradient(circle, #19d69b44, #19d69b05 70%);
+    border: 1px solid #19d69b33;
+}
+
+.hero-product {
+    position: relative;
+    width: 280px;
+    z-index: 1;
+    transform: rotate(-8deg);
+}
+
+.laptop-screen {
+    height: 180px;
+    border: 8px solid #657789;
+    border-bottom: 13px solid #293c50;
+    border-radius: 12px;
+    background: linear-gradient(140deg, #102a40, #07111e);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    color: #19d69b;
+    gap: 10px;
+    box-shadow: 0 20px 50px #0008;
+}
+
+.screen-logo {
+    font-size: 55px;
+    font-weight: 900;
+}
+
+.laptop-base {
+    height: 13px;
+    background: linear-gradient(#a7b3c0, #536577);
+    border-radius: 3px 3px 12px 12px;
+    margin: 0 -20px;
+}
+
+.floating-tag {
+    position: absolute;
+    bottom: 20px;
+    right: 0;
+    padding: 12px 17px;
+    background: #172e40;
+    border: 1px solid #19d69b66;
+    color: #19d69b;
+    font-size: 11px;
+    letter-spacing: 1px;
+    border-radius: 8px;
+}
+
+/* =====================================
+   CATEGORY SECTION
+===================================== */
+
+.category-section {
+    padding: 65px 8%;
+    background: #0b1421;
+}
+
+.section-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    margin-bottom: 30px;
+}
+
+.section-heading h2,
+.shopping-banner h2 {
+    color: white;
+    font-size: 30px;
+    margin: 10px 0;
+}
+
+.section-heading > a {
+    color: #19d69b;
+    text-decoration: none;
+}
+
+.category-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.category-card {
+    padding: 27px 20px;
+    border: 1px solid #25364a;
+    border-radius: 12px;
+    background: #111f30;
+    text-decoration: none;
+    transition: 0.2s;
+}
+
+.category-card:hover {
+    transform: translateY(-5px);
+    border-color: #19d69b;
+}
+
+.category-card > span {
+    font-size: 35px;
+}
+
+.category-card h3 {
+    color: white;
+    margin: 15px 0 7px;
+}
+
+.category-card p {
+    color: #94a5b7;
+    font-size: 13px;
+}
+
+/* =====================================
+   SHOPPING BANNER
+===================================== */
+
+.shopping-banner {
+    margin: 55px 8%;
+    padding: 45px;
+    background: linear-gradient(110deg, #122c3c, #102033);
+    border: 1px solid #263e50;
+    border-radius: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.shopping-banner p {
+    color: #aab8c8;
+    line-height: 1.8;
+    margin-bottom: 25px;
+}
+
+.banner-icon {
+    font-size: 100px;
+    color: #19d69b;
+}
+
+/* =====================================
+   FOOTER
+===================================== */
+
+footer {
+    text-align: center;
+    padding: 30px;
+    color: #718096;
+}
+
+.site-footer {
+    background: #070d17;
+    padding: 35px 8%;
+    text-align: center;
+    border-top: 1px solid #25364a;
+}
+
+.site-footer .brand {
+    justify-content: center;
+}
+
+.site-footer p {
+    color: #aab8c8;
+    margin: 12px 0;
+}
+
+.site-footer small {
+    color: #718397;
+}
+
+/* =====================================
+   RESPONSIVE DESIGN
+===================================== */
+
+@media (max-width: 800px) {
+
+    .shop-hero {
+        grid-template-columns: 1fr;
+        padding: 55px 7%;
+    }
+
+    .hero-visual {
+        min-height: 260px;
+    }
+
+    .category-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+@media (max-width: 600px) {
+
+    nav {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav a {
+        margin-left: 10px;
+    }
+
+    .main-nav {
+        justify-content: center;
+    }
+
+    .nav-links {
+        justify-content: center;
+        gap: 14px;
+    }
+
+    .category-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .section-heading,
+    .shopping-banner {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .shopping-banner {
+        padding: 28px;
+    }
+
+    .hero-features {
+        gap: 20px;
+    }
+
+    .container {
+        width: 92%;
+    }
+
+    .hero {
+        padding: 30px;
+    }
+
+    .search-box {
+        flex-direction: column;
+    }
+
+}
+

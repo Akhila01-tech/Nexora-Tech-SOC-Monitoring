@@ -1,0 +1,52 @@
+
+# Database credentials
+db.php
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+logs/
+
+# Database files
+*.sql
+*.sqlite
+*.sqlite3
+*.db
+
+# Backups
+*.bak
+*.backup
+*.old
+backup/
+backups/
+
+# Temporary files
+*.tmp
+*.temp
+*~
+*.swp
+*.swo
+*.orig
+
+# Local configuration
+config.local.php
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
+
+# Dependencies
+vendor/
+node_modules/
+
+# Git repository
+.git/
+
