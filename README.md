@@ -140,11 +140,11 @@ Monitoring activities included:
 
 **Detection Dashboard – 2**
 
-![Detection Dashboard 2](screenshots/02-security-onion/detection-dashboard-2.jpg)
+![Detection Dashboard 2](screenshots/02-security-onion/detetcion-dashboard-2.jpg)
 
 **Detection Graph**
 
-![Detection Graph](screenshots/02-security-onion/detection-graph.jpg)
+![Detection Graph](screenshots/02-security-onion/detetcion-graph.jpg)
 
 ## Automated Alerting – ElastAlert & Discord
 
