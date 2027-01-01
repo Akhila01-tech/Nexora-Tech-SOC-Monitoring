@@ -225,7 +225,8 @@ Nexora-Tech-SOC-Monitoring/
 ├── README.md
 └── .gitignore
 ```
-
+## Incident Reports
+- [SSH Brute Force Detection](SSH_Brute_Force_Incident_Report.pdf)
 ## Disclaimer
 
 This project is intentionally vulnerable and was developed strictly for cybersecurity education, authorized security testing, and SOC monitoring demonstrations.
